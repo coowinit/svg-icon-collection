@@ -1,0 +1,27 @@
+# 品牌资源导航
+
+以下链接指向品牌网站或使用指南。请在品牌方页面核对最新使用条件。当前版本不提供品牌标志文件，也不表示获得品牌背书。
+
+- [Behance](https://www.behance.net)
+- [Discord](https://discord.com/branding)
+- [Dribbble](https://dribbble.com/branding)
+- [Facebook](https://about.meta.com/brand/resources/facebook/logo)
+- [Figma](https://www.figma.com/using-the-figma-brand/)
+- [GitHub](https://github.com/logos)
+- [GitLab](https://about.gitlab.com/press/press-kit/)
+- [Google](https://about.google/brand-resource-center/brand-elements/)
+- [Google Chrome](https://www.google.com/chrome/)
+- [Instagram](https://about.meta.com/brand/resources/instagram)
+- [PayPal](https://www.paypal.com/)
+- [Pinterest](https://business.pinterest.com/en/brand-guidelines)
+- [Reddit](https://www.redditinc.com/brand)
+- [Shopify](https://www.shopify.com/brand-assets)
+- [Spotify](https://developer.spotify.com/documentation/design)
+- [Telegram](https://telegram.org/press)
+- [TikTok](https://tiktok.com)
+- [Vimeo](https://press.vimeo.com/brand-guidelines)
+- [WeChat](https://www.wechat.com/)
+- [WhatsApp](https://about.meta.com/brand/resources/whatsapp/whatsapp-brand)
+- [WooCommerce](https://woocommerce.com/trademark-guidelines)
+- [WordPress](https://wordpress.org/about/logos/)
+- [YouTube](https://www.youtube.com/howyoutubeworks/resources/brand-resources/#logos-icons-and-colors)
