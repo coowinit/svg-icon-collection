@@ -1,8 +1,10 @@
 # SVG Icon Collection
 
+[![最新版本](https://img.shields.io/github/v/release/coowinit/svg-icon-collection)](https://github.com/coowinit/svg-icon-collection/releases/latest) [![最近提交](https://img.shields.io/github/last-commit/coowinit/svg-icon-collection)](https://github.com/coowinit/svg-icon-collection/commits/main/)
+
 ![SVG 文件 360](https://img.shields.io/badge/SVG-360-2459C4) ![圆形旗标 249](https://img.shields.io/badge/Circle_Flags-249-087F73) ![品牌链接 23](https://img.shields.io/badge/Brand_links-23-6849A8)
 
-[打开图标收藏页](https://coowinit.github.io/svg-icon-collection/) · [国家和地区对照表](flags.csv) · [更新记录](CHANGELOG.md) · [贡献指南](CONTRIBUTING.md)
+[打开图标收藏页](https://coowinit.github.io/svg-icon-collection/) · [下载最新版本](https://github.com/coowinit/svg-icon-collection/releases/latest) · [在线许可说明](https://coowinit.github.io/svg-icon-collection/notices.html) · [国家和地区对照表](flags.csv) · [更新记录](CHANGELOG.md) · [贡献指南](CONTRIBUTING.md)
 
 为网页设计和前端开发整理的 SVG 素材库。按名称、关键词或国家代码查找图标，预览后可直接下载原始 SVG。页面使用 HTML、CSS 和原生 JavaScript，无需构建或安装依赖。
 
@@ -58,6 +60,38 @@
 }
 ```
 
+### 调整图标颜色
+
+Tabler 图标通过 `currentColor` 设置描边或填充色。要让图标跟随按钮文字变色，可将 SVG 源码直接放入 HTML。下面以首页图标为例，复制 [home.svg](icons/home.svg) 的完整内容，替换示例中的注释，并保留文件内的许可声明。
+
+```html
+<button class="home-button" type="button">
+  <span aria-hidden="true">
+    <!-- 在这里粘贴 home.svg 的完整源码 -->
+  </span>
+  首页
+</button>
+```
+
+```css
+.home-button {
+  color: #2459c4;
+}
+
+.home-button:hover,
+.home-button:focus-visible {
+  color: #163b87;
+}
+
+.home-button svg {
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.125em;
+}
+```
+
+通过 `<img>` 引用外部 SVG 时，图形通常不会继承父元素的 `color`。彩色旗标建议使用 `<img>` 展示并保留原始配色。
+
 ## 本地预览与部署
 
 下载仓库压缩包并解压，或运行以下命令克隆仓库。
@@ -73,14 +107,16 @@ cd svg-icon-collection
 
 ## 图标来源与许可
 
-各类素材的来源和许可分别记录。Circle Flags 的 MIT 许可仅适用于相应旗标，不能据此推定整个仓库采用同一许可。
+当前收录的 **360 个 SVG 文件**分别来自 Circle Flags 和 Tabler Icons，两个上游项目均采用 MIT 许可。每个 SVG 文件都内嵌了对应的版权声明和许可全文。复制、修改或分发图标时，请保留这些声明，尤其要注意 SVG 压缩工具是否会删除注释。
+
+上述许可说明适用于相应的 SVG 素材。仓库中的 HTML、CSS 和 JavaScript 代码需另行确认授权范围。使用国旗、徽记等特殊标识时，还应核对使用地区及具体场景的适用规定。
 
 | 素材 | 来源与使用说明 |
 | --- | --- |
 | 圆形旗标 | [Circle Flags 2.8.3](https://www.npmjs.com/package/circle-flags/v/2.8.3) · Copyright (c) 2026 HatScripts。原图重命名并加入许可注释，分发时保留[版权与 MIT 许可全文](LICENSE-CIRCLE-FLAGS.md)。 |
-| 通用及功能图标 | 111 个文件来自 [Tabler Icons 3.34.1](tabler.csv)，覆盖 110 款图形，附 [MIT 许可](LICENSE-TABLER.txt)。 |
+| 通用及功能图标 | [Tabler Icons 3.34.1](https://www.npmjs.com/package/@tabler/icons/v/3.34.1) · Copyright (c) 2020-2024 Paweł Kuna。111 个文件覆盖 110 款图形，详见[逐项来源](tabler.csv)及[MIT 许可全文](LICENSE-TABLER.txt)。 |
 
-详见 [第三方声明](THIRD_PARTY_NOTICES.md) 和 [在线许可说明](notices.html)。
+详见 [第三方声明](THIRD_PARTY_NOTICES.md) 和 [在线许可说明](https://coowinit.github.io/svg-icon-collection/notices.html)。
 
 ## 文件索引
 
@@ -90,6 +126,8 @@ cd svg-icon-collection
 | [js/icons.js](js/icons.js) · [js/app.js](js/app.js) | 图标清单及筛选、搜索、下载逻辑 |
 | [icons/](icons/) | SVG 原文件 |
 | [flags.csv](flags.csv) · [LICENSE-CIRCLE-FLAGS.md](LICENSE-CIRCLE-FLAGS.md) | 旗标对照表与许可 |
+| [tabler.csv](tabler.csv) · [LICENSE-TABLER.txt](LICENSE-TABLER.txt) | 通用图标的上游文件映射与许可 |
+| [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) · [notices.html](notices.html) | 第三方素材署名、历史来源记录及许可页面源码 |
 | [BRAND_SOURCES.md](BRAND_SOURCES.md) | 品牌资源导航 |
 | [README.md](README.md) · [CHANGELOG.md](CHANGELOG.md) · [CONTRIBUTING.md](CONTRIBUTING.md) | 使用说明、更新历史与维护流程 |
 
