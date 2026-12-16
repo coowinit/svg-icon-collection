@@ -19,7 +19,7 @@
 
 ## 2. 核对来源与 SVG 内容
 
-Tabler 图标同步更新 [tabler.csv](tabler.csv)。保留文件内许可，核对 [第三方声明](THIRD_PARTY_NOTICES.md) 和 [页面说明](notices.html)。
+Tabler 图标的来源 URL 需包含正确的样式目录（`outline` 或 `filled`）。`cart.svg` 和 `cart-shopping-regular.svg` 是同图形的兼容路径，更新时请同步检查。Tabler 图标同步更新 [tabler.csv](tabler.csv)。保留文件内许可，核对 [第三方声明](THIRD_PARTY_NOTICES.md) 和 [页面说明](notices.html)。
 
 - 确认来源条款允许公开提供 SVG 原文件下载。记录文件名、作者或项目、原始链接、获取日期、版本和许可，保留适用的署名及许可声明。来源不明的文件先暂缓收录。
 - 品牌外链同步更新 [BRAND_SOURCES.md](BRAND_SOURCES.md)。旗标同步更新 [flags.csv](flags.csv)，升级素材版本时核对来源链接、[许可文件](LICENSE-CIRCLE-FLAGS.md) 和 README。

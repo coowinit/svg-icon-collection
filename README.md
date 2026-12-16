@@ -36,6 +36,10 @@
 
 按 `flag-{两位小写代码}.svg` 拼接路径。例如英国使用 `flag-gb.svg`。如果手中是三位代码 `GBR`，先查对照表转换为 `GB`。语言代码与国家代码含义不同，网站语言选择器应按目标地区指定旗标。
 
+## 购物车样式
+
+搜索 `cart-shopping` 可对比[线框](icons/cart-shopping-regular.svg)和[实心](icons/cart-shopping-solid.svg)两种样式，分别对应 Tabler 的 `outline/shopping-cart.svg` 和 `filled/shopping-cart.svg`。两者均使用 24 × 24 画布与 `currentColor`。旧路径 [cart.svg](icons/cart.svg) 与线框版内容相同，保留它以兼容已有引用。
+
 ## 网页使用示例
 
 将所需文件复制到网页同级的 `icons/` 目录。独立传达信息的图标可用 `alt` 标明含义，旁边已有同义文字时可使用空的 `alt`，避免屏幕阅读器重复朗读。
@@ -74,8 +78,7 @@ cd svg-icon-collection
 | 素材 | 来源与使用说明 |
 | --- | --- |
 | 圆形旗标 | [Circle Flags 2.8.3](https://www.npmjs.com/package/circle-flags/v/2.8.3) · Copyright (c) 2026 HatScripts。原图重命名并加入许可注释，分发时保留[版权与 MIT 许可全文](LICENSE-CIRCLE-FLAGS.md)。 |
-| 两款 `cart-shopping-*.svg` | Font Awesome Free 7.3.1，© 2026 Fonticons, Inc.，图标采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。保留原文件中的署名与[许可信息](https://fontawesome.com/license/free)，如有修改请注明。 |
-| 其他通用图标 | 109 个 [Tabler Icons](tabler.csv) 3.34.1 线性图标，附 [MIT 许可](LICENSE-TABLER.txt)。 |
+| 通用及功能图标 | 111 个文件来自 [Tabler Icons 3.34.1](tabler.csv)，覆盖 110 款图形，附 [MIT 许可](LICENSE-TABLER.txt)。 |
 
 详见 [第三方声明](THIRD_PARTY_NOTICES.md) 和 [在线许可说明](notices.html)。
 

@@ -108,3 +108,5 @@ tag.svg,tag.svg,https://cdn.jsdelivr.net/npm/@tabler/icons@3.34.1/icons/outline/
 gift.svg,gift.svg,https://cdn.jsdelivr.net/npm/@tabler/icons@3.34.1/icons/outline/gift.svg
 barcode.svg,barcode.svg,https://cdn.jsdelivr.net/npm/@tabler/icons@3.34.1/icons/outline/barcode.svg
 qr-code.svg,qrcode.svg,https://cdn.jsdelivr.net/npm/@tabler/icons@3.34.1/icons/outline/qrcode.svg
+cart-shopping-regular.svg,shopping-cart.svg,https://cdn.jsdelivr.net/npm/@tabler/icons@3.34.1/icons/outline/shopping-cart.svg
+cart-shopping-solid.svg,shopping-cart.svg,https://cdn.jsdelivr.net/npm/@tabler/icons@3.34.1/icons/filled/shopping-cart.svg

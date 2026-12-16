@@ -4,7 +4,7 @@
 
 - [Behance](https://www.behance.net)
 - [Discord](https://discord.com/branding)
-- [Dribbble](https://dribbble.com/branding)
+- [Dribbble](https://dribbble.com/media-kit)
 - [Facebook](https://about.meta.com/brand/resources/facebook/logo)
 - [Figma](https://www.figma.com/using-the-figma-brand/)
 - [GitHub](https://github.com/logos)
